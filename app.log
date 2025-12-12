@@ -1,0 +1,27 @@
+2025-10-01 10:00:01,105 - INFO - MAIN - Starting application: DataAnalyticsService v2.1.0
+2025-10-01 10:00:01,250 - DEBUG - CONFIG - Loading configuration from environment variables.
+2025-10-01 10:00:01,401 - INFO - DB_CONN - Attempting connection to database 'analytics_db' on port 5432.
+2025-10-01 10:00:01,455 - DEBUG - DB_CONN - Connection successful. Pool size set to 10.
+2025-10-01 10:00:02,001 - INFO - API_HANDLER - Initializing external API client for weather service.
+2025-10-01 10:00:03,500 - DEBUG - JOB_QUEUE - Found 5 pending ETL jobs to process.
+2025-10-01 10:00:04,112 - INFO - ETL_PROCESS - Starting Job ID: J-4892. Data Source: IPL_Matches_2024.
+2025-10-01 10:00:04,305 - WARNING - ETL_PROCESS - Dataset 'IPL_Matches_2024' is older than 7 days. Using cached version.
+2025-10-01 10:00:05,809 - DEBUG - ETL_PROCESS - Successfully processed 74 match records.
+2025-10-01 10:00:06,120 - INFO - ETL_PROCESS - Starting Job ID: J-4893. Data Source: Finance_Market.
+2025-10-01 10:00:07,501 - ERROR - API_HANDLER - Request to Financial API failed with status code 403 (Forbidden). Token expired.
+2025-10-01 10:00:07,502 - ERROR - ETL_PROCESS - Job J-4893 failed during data fetching. Skipping this job.
+2025-10-01 10:00:08,011 - DEBUG - JOB_QUEUE - 3 jobs remaining in the queue.
+2025-10-01 10:00:09,100 - CRITICAL - MAIN - Unhandled exception detected in main thread. Shutting down immediately.
+2025-10-01 10:00:09,101 - ERROR - DB_CONN - Disconnecting database due to application failure.
+2025-10-01 10:00:09,102 - INFO - MAIN - Application terminated. Uptime: 00:00:08.0002025-10-01 15:06:46,487-INFO-This is my first log
+2025-10-01 15:06:46,487-DEBUG-This is my debug log msg
+2025-10-01 15:06:46,488-ERROR-This is error log
+2025-10-01 15:06:54,996-INFO-This is my first log
+2025-10-01 15:06:54,996-DEBUG-This is my debug log msg
+2025-10-01 15:06:54,996-ERROR-This is error log
+2025-10-01 15:07:02,004-INFO-This is my first log
+2025-10-01 15:07:02,005-DEBUG-This is my debug log msg
+2025-10-01 15:07:02,005-ERROR-This is error log
+2025-10-01 16:53:42,596-ERROR-No such comm target registered: jupyter.widget.control
+2025-10-01 16:53:42,599-WARNING-No such comm: d758ce3a-5462-4d68-9ee4-45cc01b71f3b
+2025-10-01 16:53:42,599-DEBUG-Current comms: []

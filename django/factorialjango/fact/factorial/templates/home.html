@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Single Input Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    form {
+      background: #ffffff;
+      padding: 20px 30px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      display: flex;
+      gap: 10px;
+      align-items: center;
+    }
+    input[type="text"] {
+      padding: 10px;
+      font-size: 16px;
+      border: 1.5px solid #ccc;
+      border-radius: 5px;
+      width: 250px;
+      transition: border-color 0.3s ease;
+    }
+    input[type="text"]:focus {
+      border-color: #3076fe;
+      outline: none;
+      box-shadow: 0 0 5px #3076fe;
+    }
+    button {
+      padding: 11px 20px;
+      font-size: 16px;
+      background-color: #3076fe;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+    }
+    button:hover {
+      background-color: #1e4ed0;
+    }
+  </style>
+</head>
+<body>
+  <form action="/submit/" method="post">
+     {% csrf_token %}
+    <input type="text" name="number" placeholder="Enter your input" required />
+    <button type="submit">Submit</button>
+  </form>
+</body>
+</html>

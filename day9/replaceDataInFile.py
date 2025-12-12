@@ -1,0 +1,6 @@
+file=open("new_file.txt","r")
+str1=input("Enter a word to replace:")
+str2=input("Enter a replacement word:")
+data=file.read().replace(str1,str2)
+newFile=open("replacefile.txt","w")
+newFile.write(data)
